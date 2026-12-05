@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Yesska.org, building and growing innovative digital projects.<br><br>👯 I’m looking to collaborate on innovative projects, technology, startups, and open-source initiatives.<br><br>🤝 I’m looking for help with scaling Yesska, exploring new technologies, and building strategic partnerships.<br><br>🌱 I’m currently learning new technologies, software development, business strategy, and digital innovation.<br><br>💬 Ask me about Yesska, entrepreneurship, technology, project management, and innovation.<br><br>⚡ Fun fact: I believe every great idea starts with a vision and the courage to make it happen.
+🔭 I’m currently working on Yesska.org & unforgettable.lol, building and growing innovative digital projects.<br><br>👯 I’m looking to collaborate on innovative projects, technology, startups, and open-source initiatives.<br><br>🤝 I’m looking for help with scaling Yesska, exploring new technologies, and building strategic partnerships.<br><br>🌱 I’m currently learning new technologies, software development, business strategy, and digital innovation.<br><br>💬 Ask me about Yesska, entrepreneurship, technology, project management, and innovation.<br><br>⚡ Fun fact: I believe every great idea starts with a vision and the courage to make it happen.
 
 
 ## 🌐 Socials:
@@ -12,14 +12,5 @@
 ![](https://streak-stats.demolab.com/?user=iyesska&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=iyesska&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=iyesska&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
----
-[![](https://komarev.com/ghpvc/?username=iyesska&icon=0&color=0)](https://visitcount.itsvg.in)
-
   ## 💰 You can help me by Donating
   [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/rthyv) 
-
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
