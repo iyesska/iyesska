@@ -1,16 +1,100 @@
-# 💫 About Me:
-🔭 I’m currently working on Yesska.org & unforgettable.lol, building and growing innovative digital projects.<br><br>👯 I’m looking to collaborate on innovative projects, technology, startups, and open-source initiatives.<br><br>🤝 I’m looking for help with scaling Yesska, exploring new technologies, and building strategic partnerships.<br><br>🌱 I’m currently learning new technologies, software development, business strategy, and digital innovation.<br><br>💬 Ask me about Yesska, entrepreneurship, technology, project management, and innovation.<br><br>⚡ Fun fact: I believe every great idea starts with a vision and the courage to make it happen.
+ <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=30&text=YESSKA&fontSize=24&fontColor=FFFFFF&fontAlignY=50" width="100%" />
 
-## 🌐 Socials:
-[![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/yesskaskejk) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/yesskaskejk) 
+```text
+██╗   ██╗███████╗███████╗███████╗██╗  ██╗ █████╗
+╚██╗ ██╔╝██╔════╝██╔════╝██╔════╝██║ ██╔╝██╔══██╗
+ ╚████╔╝ █████╗  ███████╗███████╗█████╔╝ ███████║
+  ╚██╔╝  ██╔══╝  ╚════██║╚════██║██╔═██╗ ██╔══██║
+   ██║   ███████╗███████║███████║██║  ██╗██║  ██║
+   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
+```
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=iyesska&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=iyesska&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=iyesska&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+### YO MARCO LA DIFERENCIA.
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/rthyv) 
+*I don't follow patterns. I create my own.*
+
+[WEBSITE](https://yesska.org/) · [X](https://x.com/yesskaskejk) · [PINTEREST](https://www.pinterest.com/yesskaskejk/)
+
+</div>
+
+---
+
+## 01 — THE PERSON
+
+I'm Yesska.
+
+Developer, creator and independent thinker.
+
+I believe ideas are worthless until you have the courage to build them. I'm interested in technology, software, digital experiences and creating things that stand out.
+
+I don't want to build another version of what's already out there.
+
+**I want to make something different.**
+
+## 02 — CURRENTLY BUILDING
+
+| PROJECT | DESCRIPTION |
+|:---|:---|
+| [Yesska.org](https://yesska.org/) | Building, experimenting and evolving. |
+| [Unforgettable](https://unforgettable.lol/) | Making something worth remembering. |
+
+## 03 — THE TOOLBOX
+
+**LANGUAGES**
+
+<p>
+  <img src="https://img.shields.io/badge/C-18181B?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-18181B?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-18181B?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-18181B?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rust-18181B?style=for-the-badge&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/PowerShell-18181B?style=for-the-badge&logo=powershell&logoColor=white" />
+</p>
+
+**FRAMEWORKS & TECHNOLOGIES**
+
+<p>
+  <img src="https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Angular-18181B?style=for-the-badge&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-18181B?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-18181B?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure-18181B?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+</p>
+
+## 04 — GITHUB ACTIVITY
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=iyesska&show_icons=true&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=999999&icon_color=FFFFFF&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iyesska&layout=compact&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=999999" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=iyesska&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=999999&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" />
+
+</div>
+
+## 05 — CONNECT
+
+- **X:** [@yesskaskejk](https://x.com/yesskaskejk)
+- **Pinterest:** [yesskaskejk](https://www.pinterest.com/yesskaskejk/)
+- **Website:** [yesska.org](https://yesska.org/)
+
+## 06 — SUPPORT THE WORK
+
+If you believe in independent creators and what I'm building, consider supporting my work.
+
+---
+
+<div align="center">
+
+**NO COPIES. NO LIMITS. NO FOLLOWING.**
+
+### YO MARCO LA DIFERENCIA.
+
+© YESSKA — Built with intention.
+
+</div>
