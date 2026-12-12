@@ -1,7 +1,5 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=30&text=YESSKA&fontSize=24&fontColor=FFFFFF&fontAlignY=50" width="100%" />
-
 ```text
 ██╗   ██╗███████╗███████╗███████╗██╗  ██╗ █████╗
 ╚██╗ ██╔╝██╔════╝██╔════╝██╔════╝██║ ██╔╝██╔══██╗
@@ -15,15 +13,15 @@
 
 *I don't follow patterns. I create my own.*
 
-[WEBSITE](https://yesska.org/) · [X](https://x.com/yesskaskejk) · [PINTEREST](https://www.pinterest.com/yesskaskejk/)
+[WEBSITE](https://yesska.org/) · [ACADEMY](https://unforgettable.lol) · [X](https://x.com/yesskaskejk) · [PINTEREST](https://www.pinterest.com/yesskaskejk/)
 
 </div>
 
 ---
 
-## 01 — THE PERSON
+## 01 — whoami
 
-I'm Yesska.
+im yesska.
 
 Developer, creator and independent thinker.
 
@@ -87,14 +85,16 @@ I don't want to build another version of what's already out there.
 
 If you believe in independent creators and what I'm building, consider supporting my work.
 
+<div align="center">
+
+<a href="https://paypal.me/rthyv">   <img src="https://img.shields.io/badge/Support_my_work-18181B?style=for-the-badge&logo=paypal&logoColor=white" alt="Support my work with PayPal" /> </a>
+
+</div>
+
 ---
 
 <div align="center">
 
 **NO COPIES. NO LIMITS. NO FOLLOWING.**
-
-### YO MARCO LA DIFERENCIA.
-
-© YESSKA — Built with intention.
 
 </div>
