@@ -70,7 +70,7 @@ FRAMEWORKS & TECHNOLOGIES
 
 <img
   width="49%"
-  src="https://github-readme-stats.vercel.app/api?username=iyesska&show_icons=true&theme=tokyonight&count_private=true"
+  src="https://github-stats-extended.vercel.app/api?username=iyesska&show_icons=true&count_private=true"
   alt="GitHub Stats"
 />
 
