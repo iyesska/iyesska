@@ -1,6 +1,5 @@
 <div align="center">
 
-text
 ██╗   ██╗███████╗███████╗███████╗██╗  ██╗ █████╗
 ╚██╗ ██╔╝██╔════╝██╔════╝██╔════╝██║ ██╔╝██╔══██╗
  ╚████╔╝ █████╗  ███████╗███████╗█████╔╝ ███████║
@@ -8,11 +7,12 @@ text
    ██║   ███████╗███████║███████║██║  ██╗██║  ██║
    ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
 
-YO MARCO LA DIFERENCIA.
 
-I don't follow patterns. I create my own.
+<h3>YO MARCO LA DIFERENCIA.</h3>
 
-WEBSITE · ACADEMY · X · PINTEREST
+<i>I don't follow patterns. I create my own.</i>
+
+<a href="https://yesska.org/">WEBSITE</a> · <a href="https://unforgettable.lol/">ACADEMY</a> · <a href="https://x.com/yesskaskejk">X</a> · <a href="https://www.pinterest.com/yesskaskejk/">PINTEREST</a>
 
 </div>
 
@@ -61,11 +61,13 @@ FRAMEWORKS & TECHNOLOGIES
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats-iyesskas-projects.vercel.app/api?username=iyesska&show_icons=true&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=999999&icon_color=FFFFFF&include_all_commits=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats-iyesskas-projects.vercel.app/api?username=iyesska&show_icons=true&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=999999&icon_color=FFFFFF&include_all_commits=true&count_private=true" alt="GitHub Stats" />
 
-<img width="49%" src="https://github-readme-stats-iyesskas-projects.vercel.app/api/top-langs/?username=iyesska&layout=compact&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=999999&count_private=true" />
+<img width="49%" src="https://github-readme-stats-iyesskas-projects.vercel.app/api/top-langs/?username=iyesska&layout=compact&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=999999&count_private=true" alt="Top Languages" />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=iyesska&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=999999&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" />
+<br />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=iyesska&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=999999&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" alt="GitHub Streak" />
 
 </div>
 
@@ -83,10 +85,10 @@ If you believe in independent creators and what I'm building, consider supportin
 <img src="https://img.shields.io/badge/Support_my_work-18181B?style=for-the-badge&logo=paypal&logoColor=white" alt="Support my work with PayPal" />
 </a>
 
-</div>
+<br /><br />
 
-<div align="center">
+<strong>NO COPIES. NO LIMITS. NO FOLLOWING.</strong>
 
-NO COPIES. NO LIMITS. NO FOLLOWING.
+<h3>YO MARCO LA DIFERENCIA.</h3>
 
 </div>
