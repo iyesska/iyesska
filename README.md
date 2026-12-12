@@ -78,6 +78,9 @@ FRAMEWORKS & TECHNOLOGIES
 
 </div>
 
+
+</div>
+
 ## 05 — CONNECT
 - **X:** [@yesskaskejk](https://x.com/yesskaskejk)
 - **Pinterest:** [yesskaskejk](https://www.pinterest.com/yesskaskejk/)
