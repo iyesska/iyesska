@@ -1,25 +1,22 @@
- <div align="center">
+<div align="center">
 
-```text
+text
 ██╗   ██╗███████╗███████╗███████╗██╗  ██╗ █████╗
 ╚██╗ ██╔╝██╔════╝██╔════╝██╔════╝██║ ██╔╝██╔══██╗
  ╚████╔╝ █████╗  ███████╗███████╗█████╔╝ ███████║
   ╚██╔╝  ██╔══╝  ╚════██║╚════██║██╔═██╗ ██╔══██║
    ██║   ███████╗███████║███████║██║  ██╗██║  ██║
    ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
-```
 
-### YO MARCO LA DIFERENCIA.
+YO MARCO LA DIFERENCIA.
 
-*I don't follow patterns. I create my own.*
+I don't follow patterns. I create my own.
 
-[WEBSITE](https://yesska.org/) · [ACADEMY](https://unforgettable.lol) · [X](https://x.com/yesskaskejk) · [PINTEREST](https://www.pinterest.com/yesskaskejk/)
+WEBSITE · ACADEMY · X · PINTEREST
 
 </div>
 
----
-
-## 01 — whoami
+01 — whoami
 
 im yesska.
 
@@ -29,72 +26,67 @@ I believe ideas are worthless until you have the courage to build them. I'm inte
 
 I don't want to build another version of what's already out there.
 
-**I want to make something different.**
+I want to make something different.
 
-## 02 — CURRENTLY BUILDING
+02 — CURRENTLY BUILDING
+PROJECT	DESCRIPTION
+Yesska.org	Building, experimenting and evolving.
+Unforgettable	Making something worth remembering.
+03 — THE TOOLBOX
 
-| PROJECT | DESCRIPTION |
-|:---|:---|
-| [Yesska.org](https://yesska.org/) | Building, experimenting and evolving. |
-| [Unforgettable](https://unforgettable.lol/) | Making something worth remembering. |
-
-## 03 — THE TOOLBOX
-
-**LANGUAGES**
+LANGUAGES
 
 <p>
-  <img src="https://img.shields.io/badge/C-18181B?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-18181B?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-18181B?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-18181B?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rust-18181B?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/PowerShell-18181B?style=for-the-badge&logo=powershell&logoColor=white" />
+<img src="https://img.shields.io/badge/C-18181B?style=for-the-badge&logo=c&logoColor=white" />
+<img src="https://img.shields.io/badge/C++-18181B?style=for-the-badge&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/C%23-18181B?style=for-the-badge&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-18181B?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Rust-18181B?style=for-the-badge&logo=rust&logoColor=white" />
+<img src="https://img.shields.io/badge/PowerShell-18181B?style=for-the-badge&logo=powershell&logoColor=white" />
 </p>
 
-**FRAMEWORKS & TECHNOLOGIES**
+FRAMEWORKS & TECHNOLOGIES
 
 <p>
-  <img src="https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Angular-18181B?style=for-the-badge&logo=angular&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-18181B?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-18181B?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Azure-18181B?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Angular-18181B?style=for-the-badge&logo=angular&logoColor=white" />
+<img src="https://img.shields.io/badge/Vite-18181B?style=for-the-badge&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/.NET-18181B?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/Azure-18181B?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 </p>
 
-## 04 — GITHUB ACTIVITY
+04 — GITHUB ACTIVITY
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=iyesska&show_icons=true&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=999999&icon_color=FFFFFF&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats-iyesskas-projects.vercel.app/api?username=iyesska&show_icons=true&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=999999&icon_color=FFFFFF&include_all_commits=true&count_private=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iyesska&layout=compact&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=999999" />
+<img width="49%" src="https://github-readme-stats-iyesskas-projects.vercel.app/api/top-langs/?username=iyesska&layout=compact&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=999999&count_private=true" />
 
 <img width="70%" src="https://streak-stats.demolab.com?user=iyesska&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=999999&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" />
 
 </div>
 
-## 05 — CONNECT
-
-- **X:** [@yesskaskejk](https://x.com/yesskaskejk)
-- **Pinterest:** [yesskaskejk](https://www.pinterest.com/yesskaskejk/)
-- **Website:** [yesska.org](https://yesska.org/)
-
-## 06 — SUPPORT THE WORK
+05 — CONNECT
+X: @yesskaskejk
+Pinterest: yesskaskejk
+Website: yesska.org
+06 — SUPPORT THE WORK
 
 If you believe in independent creators and what I'm building, consider supporting my work.
 
 <div align="center">
 
-<a href="https://paypal.me/rthyv">   <img src="https://img.shields.io/badge/Support_my_work-18181B?style=for-the-badge&logo=paypal&logoColor=white" alt="Support my work with PayPal" /> </a>
+<a href="https://paypal.me/rthyv">
+<img src="https://img.shields.io/badge/Support_my_work-18181B?style=for-the-badge&logo=paypal&logoColor=white" alt="Support my work with PayPal" />
+</a>
 
 </div>
 
----
-
 <div align="center">
 
-**NO COPIES. NO LIMITS. NO FOLLOWING.**
+NO COPIES. NO LIMITS. NO FOLLOWING.
 
 </div>
