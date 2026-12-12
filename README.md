@@ -93,7 +93,5 @@ If you believe in independent creators and what I'm building, consider supportin
 <img src="https://img.shields.io/badge/Support_my_work-18181B?style=for-the-badge&logo=paypal&logoColor=white" alt="Support my work with PayPal" />
 </a>
 
-<br /><br />
-
 <strong>NO COPIES. NO LIMITS. NO FOLLOWING.</strong>
 </div>
