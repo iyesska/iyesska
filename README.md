@@ -1,12 +1,13 @@
 <div align="center">
 
+```text
 ██╗   ██╗███████╗███████╗███████╗██╗  ██╗ █████╗
 ╚██╗ ██╔╝██╔════╝██╔════╝██╔════╝██║ ██╔╝██╔══██╗
  ╚████╔╝ █████╗  ███████╗███████╗█████╔╝ ███████║
   ╚██╔╝  ██╔══╝  ╚════██║╚════██║██╔═██╗ ██╔══██║
    ██║   ███████╗███████║███████║██║  ██╗██║  ██║
    ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
-
+```
 
 <h3>YO MARCO LA DIFERENCIA.</h3>
 
@@ -16,9 +17,11 @@
 
 </div>
 
-01 — whoami
+---
 
-im yesska.
+## 01 — whoami
+
+im Yesska.
 
 Developer, creator and independent thinker.
 
@@ -26,15 +29,19 @@ I believe ideas are worthless until you have the courage to build them. I'm inte
 
 I don't want to build another version of what's already out there.
 
-I want to make something different.
+**I want to make something different.**
 
-02 — CURRENTLY BUILDING
-PROJECT	DESCRIPTION
-Yesska.org	Building, experimenting and evolving.
-Unforgettable	Making something worth remembering.
-03 — THE TOOLBOX
+## 02 — CURRENTLY BUILDING
 
-LANGUAGES
+| PROJECT | DESCRIPTION |
+|:---|:---|
+| [Yesska.org](https://yesska.org/) | Building, experimenting and evolving. |
+| [Unforgettable](https://unforgettable.lol/) | Making something worth remembering. |
+
+
+## 03 — THE TOOLBOX
+
+**LANGUAGES**
 
 <p>
 <img src="https://img.shields.io/badge/C-18181B?style=for-the-badge&logo=c&logoColor=white" />
@@ -57,7 +64,7 @@ FRAMEWORKS & TECHNOLOGIES
 <img src="https://img.shields.io/badge/Azure-18181B?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 </p>
 
-04 — GITHUB ACTIVITY
+## 04 — GITHUB ACTIVITY
 
 <div align="center">
 
@@ -71,11 +78,12 @@ FRAMEWORKS & TECHNOLOGIES
 
 </div>
 
-05 — CONNECT
-X: @yesskaskejk
-Pinterest: yesskaskejk
-Website: yesska.org
-06 — SUPPORT THE WORK
+## 05 — CONNECT
+- **X:** [@yesskaskejk](https://x.com/yesskaskejk)
+- **Pinterest:** [yesskaskejk](https://www.pinterest.com/yesskaskejk/)
+- **Website:** [yesska.org](https://yesska.org/)
+
+## 06 — SUPPORT THE WORK
 
 If you believe in independent creators and what I'm building, consider supporting my work.
 
@@ -88,7 +96,4 @@ If you believe in independent creators and what I'm building, consider supportin
 <br /><br />
 
 <strong>NO COPIES. NO LIMITS. NO FOLLOWING.</strong>
-
-<h3>YO MARCO LA DIFERENCIA.</h3>
-
 </div>
