@@ -68,7 +68,11 @@ FRAMEWORKS & TECHNOLOGIES
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats-iyesskas-projects.vercel.app/api?username=iyesska&show_icons=true&count_private=true" alt="GitHub Stats" />
+<img
+  width="49%"
+  src="https://github-readme-stats.vercel.app/api?username=iyesska&show_icons=true&theme=tokyonight&count_private=true"
+  alt="GitHub Stats"
+/>
 
 <img width="49%" src="https://github-readme-stats-iyesskas-projects.vercel.app/api/top-langs/?username=iyesska&layout=compact&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=999999&count_private=true" alt="Top Languages" />
 
