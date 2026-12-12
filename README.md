@@ -68,17 +68,9 @@ FRAMEWORKS & TECHNOLOGIES
 
 <div align="center">
 
-<img
-  width="49%"
-  src="https://github-stats-extended.vercel.app/api?username=iyesska&show_icons=true&count_private=true"
-  alt="GitHub Stats"
-/>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=iyesska&show_icons=true&include_all_commits=true&theme=react)](https://github-stats-extended.vercel.app/api?username=iyesska&show_icons=true&include_all_commits=true&theme=react)
 
-<img
-  width="49%"
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=iyesska&layout=compact&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=999999&count_private=true"
-  alt="Top Languages"
-/>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=iyesska&langs_count=4&theme=react)](https://github-stats-extended.vercel.app/api/top-langs?username=iyesska&langs_count=4&theme=react)
 
 <br />
 
