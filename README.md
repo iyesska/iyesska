@@ -45,7 +45,9 @@ I don't want to build another version of what's already out there.
 ### [UnforgettableView](https://github.com/iyesska/UnforgettableView)
 
 A fast, native media viewer for Windows: images, video, GIFs and audio. Every frame reachable
-in both directions, no browser runtime, no telemetry.
+in both directions, no browser runtime, no telemetry. Install it from the
+[releases page](https://github.com/iyesska/UnforgettableView/releases/latest) or with Scoop,
+from the [author's bucket](https://github.com/iyesska/scoop-bucket).
 
 [![Latest release](https://img.shields.io/github/v/release/iyesska/UnforgettableView?style=flat-square&color=18181B)](https://github.com/iyesska/UnforgettableView/releases/latest)
 [![License](https://img.shields.io/badge/license-GPL--3.0--or--later-18181B?style=flat-square)](https://github.com/iyesska/UnforgettableView/blob/main/LICENSE)
