@@ -37,7 +37,6 @@ I don't want to build another version of what's already out there.
 |:---|:---|
 | [Yesska.org](https://yesska.org/) | Building, experimenting and evolving. |
 | [Unforgettable](https://unforgettable.lol/) | Making something worth remembering. |
-| [TexFlow](https://texflow-kappa.vercel.app) | Markdown → LaTeX studio with live preview and PDF export. [Source](https://github.com/iyesska/TexFlow) |
 
 
 ## 03 — THE TOOLBOX
