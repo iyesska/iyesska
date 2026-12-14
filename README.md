@@ -54,12 +54,15 @@ in both directions, no browser runtime, no telemetry.
 ### [TexFlow](https://github.com/iyesska/TexFlow)
 
 Markdown in, valid LaTeX and a professional PDF out, with live preview, templates and BibTeX
-citations.
+citations. Try it at [yesska.org/texflow](https://yesska.org/texflow).
 
 [![License](https://img.shields.io/badge/license-MIT-18181B?style=flat-square)](https://github.com/iyesska/TexFlow/blob/main/LICENSE)
+[![Live](https://img.shields.io/badge/live-yesska.org%2Ftexflow-18181B?style=flat-square)](https://yesska.org/texflow)
 
-> Both projects are open to contributors. Start with the
-> [good first issues](https://github.com/iyesska/UnforgettableView/labels/good%20first%20issue).
+> Both projects are open to contributors. UnforgettableView has
+> [good first issues](https://github.com/iyesska/UnforgettableView/labels/good%20first%20issue);
+> TexFlow's [current limits](https://github.com/iyesska/TexFlow#current-limits) are the honest
+> list of what is missing.
 
 ## 04 — THE TOOLBOX
 
