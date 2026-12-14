@@ -33,13 +33,35 @@ I don't want to build another version of what's already out there.
 
 ## 02 — CURRENTLY BUILDING
 
-| PROJECT | DESCRIPTION |
-|:---|:---|
-| [Yesska.org](https://yesska.org/) | Building, experimenting and evolving. |
-| [Unforgettable](https://unforgettable.lol/) | Making something worth remembering. |
+| PROJECT | DESCRIPTION | STATUS |
+|:---|:---|:---|
+| [UnforgettableView](https://github.com/iyesska/UnforgettableView) | Native media viewer for Windows. C++23, Win32, Direct2D. | Open source · GPL-3.0 |
+| [TexFlow](https://github.com/iyesska/TexFlow) | Markdown to LaTeX studio with live preview and PDF export. | Open source · MIT |
+| [Yesska.org](https://yesska.org/) | Building, experimenting and evolving. | In progress |
+| [Unforgettable](https://unforgettable.lol/) | Making something worth remembering. | In progress |
 
+## 03 — OPEN SOURCE
 
-## 03 — THE TOOLBOX
+### [UnforgettableView](https://github.com/iyesska/UnforgettableView)
+
+A fast, native media viewer for Windows: images, video, GIFs and audio. Every frame reachable
+in both directions, no browser runtime, no telemetry.
+
+[![Latest release](https://img.shields.io/github/v/release/iyesska/UnforgettableView?style=flat-square&color=18181B)](https://github.com/iyesska/UnforgettableView/releases/latest)
+[![License](https://img.shields.io/badge/license-GPL--3.0--or--later-18181B?style=flat-square)](https://github.com/iyesska/UnforgettableView/blob/main/LICENSE)
+[![Stars](https://img.shields.io/github/stars/iyesska/UnforgettableView?style=flat-square&color=18181B)](https://github.com/iyesska/UnforgettableView/stargazers)
+
+### [TexFlow](https://github.com/iyesska/TexFlow)
+
+Markdown in, valid LaTeX and a professional PDF out, with live preview, templates and BibTeX
+citations.
+
+[![License](https://img.shields.io/badge/license-MIT-18181B?style=flat-square)](https://github.com/iyesska/TexFlow/blob/main/LICENSE)
+
+> Both projects are open to contributors. Start with the
+> [good first issues](https://github.com/iyesska/UnforgettableView/labels/good%20first%20issue).
+
+## 04 — THE TOOLBOX
 
 **LANGUAGES**
 
@@ -64,7 +86,7 @@ FRAMEWORKS & TECHNOLOGIES
 <img src="https://img.shields.io/badge/Azure-18181B?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 </p>
 
-## 04 — GITHUB ACTIVITY
+## 05 — GITHUB ACTIVITY
 
 <div align="center">
 
@@ -81,12 +103,12 @@ FRAMEWORKS & TECHNOLOGIES
 
 </div>
 
-## 05 — CONNECT
+## 06 — CONNECT
 - **X:** [@yesskaskejk](https://x.com/yesskaskejk)
 - **Pinterest:** [yesskaskejk](https://www.pinterest.com/yesskaskejk/)
 - **Website:** [yesska.org](https://yesska.org/)
 
-## 06 — SUPPORT THE WORK
+## 07 — SUPPORT THE WORK
 
 If you believe in independent creators and what I'm building, consider supporting my work.
 
