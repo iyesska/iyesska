@@ -37,6 +37,7 @@ I don't want to build another version of what's already out there.
 |:---|:---|:---|
 | [UnforgettableView](https://github.com/iyesska/UnforgettableView) | Native media viewer for Windows. C++23, Win32, Direct2D. | Open source · GPL-3.0 |
 | [TexFlow](https://github.com/iyesska/TexFlow) | Markdown to LaTeX studio with live preview and PDF export. | Open source · MIT |
+| [Unforgettable Type](https://github.com/iyesska/UnforgettableType) | Native font manager and type specimen for Windows. C++23, Win32, Direct2D. | Open source · MIT |
 | [Yesska.org](https://yesska.org/) | Building, experimenting and evolving. | In progress |
 | [Unforgettable](https://unforgettable.lol/) | Making something worth remembering. | In progress |
 
@@ -61,10 +62,22 @@ citations. Try it at [yesska.org/texflow](https://yesska.org/texflow).
 [![License](https://img.shields.io/badge/license-MIT-18181B?style=flat-square)](https://github.com/iyesska/TexFlow/blob/main/LICENSE)
 [![Live](https://img.shields.io/badge/live-yesska.org%2Ftexflow-18181B?style=flat-square)](https://yesska.org/texflow)
 
-> Both projects are open to contributors. UnforgettableView has
+### [Unforgettable Type](https://github.com/iyesska/UnforgettableType)
+
+A native font manager and type specimen for Windows: browse installed fonts and loose font
+files, read every style, variable axis and metadata row, copy CSS, and install a family for
+your account without elevation. Get it from the
+[releases page](https://github.com/iyesska/UnforgettableType/releases/latest) or with Scoop,
+from the [author's bucket](https://github.com/iyesska/scoop-bucket).
+
+[![Latest release](https://img.shields.io/github/v/release/iyesska/UnforgettableType?style=flat-square&color=18181B)](https://github.com/iyesska/UnforgettableType/releases/latest)
+[![License](https://img.shields.io/badge/license-MIT-18181B?style=flat-square)](https://github.com/iyesska/UnforgettableType/blob/main/LICENSE)
+
+> All three projects are open to contributors. UnforgettableView has
 > [good first issues](https://github.com/iyesska/UnforgettableView/labels/good%20first%20issue);
-> TexFlow's [current limits](https://github.com/iyesska/TexFlow#current-limits) are the honest
-> list of what is missing.
+> TexFlow's [current limits](https://github.com/iyesska/TexFlow#current-limits) and
+> Unforgettable Type's [roadmap](https://github.com/iyesska/UnforgettableType/blob/main/ROADMAP.md)
+> are the honest list of what is missing.
 
 ## 04 — THE TOOLBOX
 
