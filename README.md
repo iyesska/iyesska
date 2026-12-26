@@ -1,6 +1,4 @@
 <div align="center">
-<h3>YO MARCO LA DIFERENCIA.</h3>
-
 <i>I don't follow patterns. I create my own.</i>
 
 <a href="https://yesska.org/">WEBSITE</a> · <a href="https://unforgettable.lol/">ACADEMY</a> · <a href="https://x.com/yesskaskejk">X</a> · <a href="https://www.pinterest.com/yesskaskejk/">PINTEREST</a>
